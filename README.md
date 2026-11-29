@@ -30,6 +30,5 @@ I build scalable micro-frontend architectures, enterprise web platforms, and ope
 
 ### 📫 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/primakurniawan](https://www.linkedin.com/in/primakurniawan) *(update handle if needed)*
-- **Portfolio / Website:** [your-portfolio-link.com](https://your-portfolio-link.com) *(replace or remove if not needed)*
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
+- **LinkedIn:** [linkedin.com/in/primakurniawan](https://www.linkedin.com/in/primakurniawan)
+- **Email:** [primakurniawan.dev@gmail.com](mailto:primakurniawan.dev@gmail.com)
